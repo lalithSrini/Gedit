@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/lalithSrini/Gedit/static/css/main.89ab0583.css",
+    "main.js": "/lalithSrini/Gedit/static/js/main.8190b231.js",
+    "static/js/453.d9a1f33a.chunk.js": "/lalithSrini/Gedit/static/js/453.d9a1f33a.chunk.js",
+    "index.html": "/lalithSrini/Gedit/index.html",
+    "main.89ab0583.css.map": "/lalithSrini/Gedit/static/css/main.89ab0583.css.map",
+    "main.8190b231.js.map": "/lalithSrini/Gedit/static/js/main.8190b231.js.map",
+    "453.d9a1f33a.chunk.js.map": "/lalithSrini/Gedit/static/js/453.d9a1f33a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.89ab0583.css",
+    "static/js/main.8190b231.js"
+  ]
+}
